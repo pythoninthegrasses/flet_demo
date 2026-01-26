@@ -9,7 +9,7 @@ packages = [{include = "flet_demo"}]
 [tool.poetry.dependencies]
 python = "3.10.8"
 flet = "^0.1.62"
-python-decouple = "^3.6"
+python-decouple = "^3.8"
 
 [tool.poetry.group.dev.dependencies]
 icecream = "^2.1.3"
